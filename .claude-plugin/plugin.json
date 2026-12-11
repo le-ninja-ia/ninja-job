@@ -1,0 +1,12 @@
+{
+  "name": "ninja-job",
+  "description": "Installe l'agent de recherche d'emploi ninja.IA à partir de ton CV et du poste que tu cherches.",
+  "version": "1.0.0",
+  "author": {
+    "name": "ninja.IA",
+    "url": "https://github.com/le-ninja-ia"
+  },
+  "homepage": "https://github.com/le-ninja-ia/ninja-job",
+  "repository": "https://github.com/le-ninja-ia/ninja-job",
+  "license": "MIT"
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "ninja-job",
+  "owner": {
+    "name": "ninja.IA",
+    "url": "https://github.com/le-ninja-ia"
+  },
+  "description": "L'agent IA ninja qui cherche un job pour toi : il trie les offres, adapte ton CV et postule après ton ok.",
+  "plugins": [
+    {
+      "name": "ninja-job",
+      "source": "./",
+      "description": "Installe l'agent de recherche d'emploi ninja.IA à partir de ton CV et du poste que tu cherches.",
+      "license": "MIT"
+    }
+  ]
+}
