@@ -36,11 +36,11 @@ Pose ces questions **une par une**, en proposant à chaque fois une réponse tir
 3. Où : ville, distance, télétravail.
 4. Le contrat : CDI, CDD, intérim, freelance, alternance…
 5. Son niveau d'expérience.
-6. Ce qui lui fait refuser une offre d'office (ex. horaires de nuit, permis obligatoire, langue qu'il ne parle pas).
+6. Ce qui lui fait refuser une offre d'office (ex. horaires de nuit, permis obligatoire, langue qu'il ne parle pas). Ne propose pas le salaire : le radar ne pénalise jamais une offre pour ça.
 
 ### dojo
 1. Copie `gabarits/CLAUDE.md` dans le dojo et remplace les 7 champs `{{…}}` par ses réponses (`{{CV_FICHIER}}` = le nom de son fichier CV ; `{{ELIMINATOIRES}}` = une ligne `- …` par critère).
-2. Copie `gabarits/settings.json` dans `<dojo>/.claude/settings.json`. Explique-lui en une phrase que ces réglages laissent l'agent travailler sans lui demander la permission à chaque clic, mais lui **interdisent d'envoyer un e-mail ou d'en supprimer**.
+2. Copie `gabarits/settings.json` dans `<dojo>/.claude/settings.json`. Préviens-le juste avant : Claude Code va lui demander l'autorisation d'écrire ce fichier de réglages, il doit répondre **oui**. Explique-lui en une phrase que ces réglages laissent l'agent travailler sans lui demander la permission à chaque clic, mais lui **interdisent d'envoyer un e-mail ou d'en supprimer**.
 3. Crée `candidatures.txt` (vide) et le dossier `cv-adaptes/`.
 4. Lis-lui la partie « Ce que je cherche » et « Ce qui m'élimine une offre » et demande s'il veut changer quelque chose.
 
