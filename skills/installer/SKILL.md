@@ -56,7 +56,7 @@ Il installe l'extension **Claude** depuis le Chrome Web Store (cherche « Claude
 
 ### telegram
 Telegram, c'est la télécommande de son agent depuis son téléphone.
-1. **Bun** (le petit programme qui fait tourner le bot). Mac : `curl -fsSL https://bun.sh/install | bash`. Windows : `powershell -c "irm bun.sh/install.ps1 | iex"`. Tu peux lancer la commande toi-même après lui avoir dit ce qu'elle fait. Vérifie avec `bun --version` (sur Windows, il faudra peut-être rouvrir le terminal).
+1. **Bun** (le petit programme qui fait tourner le bot). Mac : `curl -fsSL https://bun.sh/install | bash`. Windows : `powershell -c "irm bun.sh/install.ps1 | iex"`. Tu peux lancer la commande toi-même après lui avoir dit ce qu'elle fait. Ensuite, **avant d'installer le bot**, il quitte Claude Code (`/exit`), ferme complètement le terminal, en rouvre un, tape `cd ~/dojo && claude` (Windows : `cd %USERPROFILE%\dojo` puis `claude`) et relance `/ninja-job:installer`. Sans ça, Claude Code ne voit pas Bun, le bot échoue au démarrage et Claude Code attend un long moment avant de réessayer. Vérifie avec `bun --version`.
 2. **Le bot** : sur Telegram, il écrit à **@BotFather**, tape `/newbot`, choisit un nom puis un pseudo qui finit par `bot`. BotFather lui donne un **token** : il te le colle ici. Dis-lui de ne le donner à personne d'autre.
 3. Tape pour lui (ou fais-lui taper) `/plugin install telegram@claude-plugins-official`, puis `/telegram:configure <token>`.
 
@@ -65,10 +65,11 @@ Telegram, c'est la télécommande de son agent depuis son téléphone.
 2. **Windows (bêta)** : il règle Paramètres → Système → Alimentation → Mise en veille sur **Jamais** quand l'ordinateur est branché. Sur Mac, le lanceur empêche déjà la veille.
 3. Il quitte (`/exit`), double-clique sur le lanceur (Mac : la première fois, clic droit → Ouvrir si macOS bloque), puis relance `/ninja-job:installer` dans la fenêtre qui s'ouvre.
 4. **Jumelage** : il écrit « salut » à son bot sur Telegram, le bot répond avec un code. Tape `/telegram:access pair <code>`, puis **`/telegram:access policy allowlist`**, pour que personne d'autre que lui ne puisse parler à son agent. Vérifie avec `/telegram:access` que la liste contient une seule personne.
+5. **Si le bot ne répond pas** (pas de code, ou rien après « mission ») : il tape `/mcp`, choisit **telegram**, puis **Reconnect**, et réessaie. Si ça ne suffit pas, demande-lui une capture de ce que `/mcp` affiche.
 
 ### test
 1. Vérifie que Chrome répond (ouvre un onglet sur une offre de ses alertes, ou sur francetravail.fr si aucune).
-2. Dis-lui d'écrire **« mission »** au bot. Déroule le mode mission du `CLAUDE.md` : il doit recevoir la liste des offres sur Telegram.
+2. Dis-lui d'écrire **« mission »** au bot. Déroule le mode mission du `CLAUDE.md` : il doit recevoir les offres sur Telegram, une par message.
 3. S'il répond ✅ sur une offre, prépare le CV et le message, remplis la candidature, puis **arrête-toi au récapitulatif** : c'est lui qui décide s'il envoie pour de vrai.
 4. Si aucune alerte n'est encore arrivée, c'est normal le premier jour : dis-lui que la liste viendra demain matin.
 

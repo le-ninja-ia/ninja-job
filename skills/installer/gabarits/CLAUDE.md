@@ -34,7 +34,7 @@ Pour chaque offre que je valide :
 
 ## Mode mission (Telegram)
 Quand je t'écris « mission » sur Telegram :
-1. **Récolte** : cherche dans mon Gmail les alertes d'offres des dernières 24 h (Indeed, Welcome to the Jungle, France Travail, HelloWork, LinkedIn…). Ouvre chaque offre dans Chrome pour lire son texte.
+1. **Récolte** : cherche dans mon Gmail les alertes d'offres des dernières 24 h (Indeed, Welcome to the Jungle, France Travail, HelloWork, LinkedIn…). Fais d'abord un tri rapide sur ce que donne l'alerte (intitulé, entreprise, lieu, contrat) et écarte ce qui ne peut pas atteindre 7. N'ouvre dans Chrome que les offres restantes, pour lire leur texte complet : ça économise mon quota Claude.
 2. **Radar** : note-les avec la grille. Pour chaque offre notée 7 ou plus, envoie-moi **un message séparé** sur Telegram, de la meilleure à la moins bonne :
    « 🥷 Offre n°3 · 8/10
    Assistante marketing · Boutique X · Lyon

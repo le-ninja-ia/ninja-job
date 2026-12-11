@@ -65,6 +65,15 @@ class TestDepot(unittest.TestCase):
         t = lire(GAB / "lancer-ninja.command")
         self.assertLess(t.index(".bun/bin"), t.index("claude --chrome"))
 
+    def test_skill_bun_relance_et_reconnect(self):
+        # vu au test réel : Bun installé dans une session ouverte = bot en échec, puis /mcp nécessaire
+        t = lire(SKILL / "SKILL.md")
+        self.assertLess(t.index("ferme complètement le terminal"), t.index("/plugin install telegram"))
+        self.assertIn("/mcp", t)
+
+    def test_radar_trie_avant_chrome(self):
+        self.assertIn("N'ouvre dans Chrome que les offres restantes", lire(GAB / "CLAUDE.md"))
+
 
 if __name__ == "__main__":
     unittest.main()
