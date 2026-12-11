@@ -56,7 +56,7 @@ class TestDepot(unittest.TestCase):
 
     def test_coach(self):
         t = lire(RACINE / "COACH.md")
-        for bout in ("/plugin marketplace add le-ninja-ia/ninja-job", "/plugin install ninja-job@ninja-job",
+        for bout in ("/plugin install ninja-job --marketplace le-ninja-ia/ninja-job", "/plugin marketplace add le-ninja-ia/ninja-job", "/plugin install ninja-job@ninja-job",
                      "/ninja-job:installer", "bêta", "Claude Pro"):
             self.assertIn(bout, t)
 
