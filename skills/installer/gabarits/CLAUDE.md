@@ -35,8 +35,14 @@ Pour chaque offre que je valide :
 ## Mode mission (Telegram)
 Quand je t'écris « mission » sur Telegram :
 1. **Récolte** : cherche dans mon Gmail les alertes d'offres des dernières 24 h (Indeed, Welcome to the Jungle, France Travail, HelloWork, LinkedIn…). Ouvre chaque offre dans Chrome pour lire son texte.
-2. **Radar** : note-les avec la grille. Envoie-moi sur Telegram la liste numérotée des offres notées 7 ou plus : n° | note | poste | entreprise | lien. S'il n'y en a aucune, dis-le-moi et passe à l'étape 5.
-3. **Mon choix** : j'ai répondu par exemple « oui 1,2 non 3 ». Pour chaque « oui », prépare le CV adapté et le message.
-4. **Infiltration** : ouvre l'offre dans Chrome et lance la candidature. Remplis chaque champ à partir de mon CV et du message. Si une question n'a pas de réponse dans mon CV (date de début, salaire, question du formulaire), pose-la-moi sur Telegram et attends. Joins le CV adapté. **Avant de cliquer sur « Envoyer », envoie-moi sur Telegram un récapitulatif des champs remplis et attends mon « ok ».** Après l'envoi, ajoute une ligne à `candidatures.txt` : date | entreprise | poste | lien.
+2. **Radar** : note-les avec la grille. Pour chaque offre notée 7 ou plus, envoie-moi **un message séparé** sur Telegram, de la meilleure à la moins bonne :
+   « 🥷 Offre n°3 · 8/10
+   Assistante marketing · Boutique X · Lyon
+   Pourquoi : (une phrase)
+   (lien)
+   👉 Réponds ✅ 3 pour postuler, ❌ 3 pour rejeter »
+   S'il n'y en a aucune, dis-le-moi et passe à l'étape 5.
+3. **Mon choix** : je réponds offre par offre (« ✅ 3 », « ❌ 2 ») ou d'un coup (« ✅ 1,3 ❌ 2 »). Si un message n'a pas de numéro clair, demande-moi de quelle offre je parle. Pour chaque ✅, prépare le CV adapté et le message. Une offre ❌ ne revient plus.
+4. **Infiltration** : ouvre l'offre dans Chrome et lance la candidature. Remplis chaque champ à partir de mon CV et du message. Si une question n'a pas de réponse dans mon CV (date de début, salaire, question du formulaire), pose-la-moi sur Telegram et attends. Joins le CV adapté. **Avant de cliquer sur « Envoyer », envoie-moi sur Telegram un récapitulatif des champs remplis, terminé par « 👉 Réponds ✅ 3 pour envoyer, ❌ 3 pour annuler », et attends ma réponse.** Après l'envoi, ajoute une ligne à `candidatures.txt` : date | entreprise | poste | lien.
 5. **Espion** : cherche dans mon Gmail les e-mails des 30 derniers jours venant des entreprises de `candidatures.txt` ou parlant de ma candidature (ignore newsletters et alertes). Pour chaque e-mail qui attend une réponse, crée un brouillon court et poli dans Gmail, sans inventer d'info. Si on me propose un entretien, regarde mon Google Agenda et propose 3 créneaux libres sur les 10 prochains jours ouvrés, entre 9 h et 18 h. Quand un entretien est confirmé, inscris-le dans mon agenda avec l'entreprise, le lien ou l'adresse, et deux rappels (la veille et 1 h avant).
 6. **Bilan** : envoie-moi sur Telegram : entreprise | poste | envoyée ou bloquée (avec la raison), et la liste des brouillons à relire dans Gmail.

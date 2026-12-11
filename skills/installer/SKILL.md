@@ -69,7 +69,7 @@ Telegram, c'est la télécommande de son agent depuis son téléphone.
 ### test
 1. Vérifie que Chrome répond (ouvre un onglet sur une offre de ses alertes, ou sur francetravail.fr si aucune).
 2. Dis-lui d'écrire **« mission »** au bot. Déroule le mode mission du `CLAUDE.md` : il doit recevoir la liste des offres sur Telegram.
-3. S'il répond « oui » sur une offre, prépare le CV et le message, remplis la candidature, puis **arrête-toi au récapitulatif** : c'est lui qui décide s'il envoie pour de vrai.
+3. S'il répond ✅ sur une offre, prépare le CV et le message, remplis la candidature, puis **arrête-toi au récapitulatif** : c'est lui qui décide s'il envoie pour de vrai.
 4. Si aucune alerte n'est encore arrivée, c'est normal le premier jour : dis-lui que la liste viendra demain matin.
 
 ## La fin
@@ -77,6 +77,6 @@ Telegram, c'est la télécommande de son agent depuis son téléphone.
 Coche `test`, félicite-le, puis donne-lui sa routine du matin en 3 lignes :
 1. Allume l'ordi et double-clique sur **lancer-ninja**. Laisse la fenêtre ouverte.
 2. Sur Telegram, écris **mission** à ton bot.
-3. Réponds « oui 1,2 non 3 », valide chaque récapitulatif avec « ok », puis relis et envoie les brouillons dans Gmail.
+3. Chaque offre arrive dans un message à part : réponds « ✅ 3 » pour postuler ou « ❌ 3 » pour rejeter, valide chaque récapitulatif de la même façon, puis relis et envoie les brouillons dans Gmail.
 
 Rappelle les 3 règles du ninja : tu valides tout, rien d'inventé dans le CV, aucun mot de passe donné à l'IA. Et dis-lui de raconter son résultat en commentaire sous la vidéo de @le_ninja_ia.
