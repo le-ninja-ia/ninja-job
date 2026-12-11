@@ -60,6 +60,11 @@ class TestDepot(unittest.TestCase):
                      "/ninja-job:installer", "bêta", "Claude Pro"):
             self.assertIn(bout, t)
 
+    def test_lanceur_mac_path(self):
+        # double-clic = zsh non interactif : sans PATH explicite, bun et claude sont introuvables
+        t = lire(GAB / "lancer-ninja.command")
+        self.assertLess(t.index(".bun/bin"), t.index("claude --chrome"))
+
 
 if __name__ == "__main__":
     unittest.main()
